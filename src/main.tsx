@@ -501,13 +501,10 @@ function App({ s }: { s: ReturnType<typeof useKitchen> }) {
             </div>
           </>
         )}
-        <footer>
-          Mit <Heart size={14} /> für die Familie ·{" "}
-          <a href={import.meta.env.BASE_URL + "LICENSE.txt"} target="_blank">
-            Illustrationen
-          </a>
-        </footer>
       </main>
+      <footer>
+        Mit <Heart size={14} aria-label="Liebe" /> für die Familie
+      </footer>
       <datalist id="suggest">
         {[
           ...new Set(data.recipes.flatMap((x) => x.items.map((i) => i.name))),

@@ -55,9 +55,17 @@ img {
   width: 40px;
   height: 40px;
 }
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+main.wrap {
+  flex: 1;
+}
 .wrap {
   width: min(1160px, 91%);
-  margin: auto;
+  margin: 0 auto;
 }
 header {
   background: #fffefa;
@@ -375,7 +383,7 @@ footer {
   justify-content: center;
 }
 footer {
-  padding: 48px 0;
+  padding: 64px 0 22px;
   gap: 5px;
   color: var(--gray);
   font-size: 13px;
@@ -527,7 +535,22 @@ textarea {
   aside {
     display: none;
   }
+  #root {
+    --nav-height: calc(76px + env(safe-area-inset-bottom));
+    --dock-height: calc(var(--nav-height) + 28px);
+  }
+  footer {
+    position: fixed;
+    inset: auto 0 var(--nav-height);
+    z-index: 3;
+    height: 28px;
+    padding: 7px 0 0;
+    font-size: 12px;
+    background: #fffefa;
+    border-top: 1px solid var(--line);
+  }
   nav {
+    height: var(--nav-height);
     position: fixed;
     bottom: 0;
     left: 0;
@@ -535,7 +558,6 @@ textarea {
     z-index: 3;
     justify-content: space-evenly;
     background: #fffefa;
-    border-top: 1px solid var(--line);
     padding: 7px 3px calc(7px + env(safe-area-inset-bottom));
   }
   nav button {
@@ -545,11 +567,11 @@ textarea {
     width: 31%;
     border-radius: 15px;
   }
-  main {
-    padding-bottom: 85px;
+  main.wrap {
+    padding-bottom: calc(var(--dock-height) + 16px);
   }
   .toast {
-    bottom: 105px;
+    bottom: calc(var(--dock-height) + 10px);
   }
   .recipes {
     grid-template-columns: repeat(2, minmax(0, 1fr));
