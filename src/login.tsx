@@ -15,7 +15,7 @@ export function Gate({ s }: { s: ReturnType<typeof useKitchen> }) {
       <section className="panel">
         <img src={import.meta.env.BASE_URL + "icon.svg"} alt="" />
         <h1>Katrins Küche</h1>
-        <p>Gerichte, Wochenplan & Einkaufsliste</p>
+        <p>Weil Prinzessinnen einfach besser kochen</p>
         {s.userId === undefined || s.userId ? (
           <div className="family">
             <p role="status">
