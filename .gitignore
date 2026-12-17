@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+test-results/
+*.log
+
+privat/
+.summer/
+.verification/

@@ -1,0 +1,53 @@
+.welcome {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background:
+    radial-gradient(ellipse at 30% 5%, #e8f1e5, transparent 58%), #fbf8ef;
+}
+.welcome .panel {
+  width: min(420px, 100%);
+  margin: 0;
+  text-align: center;
+  padding: clamp(22px, 6vw, 42px);
+  box-shadow: 0 12px 50px #2345330d;
+}
+.welcome img {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 18px;
+}
+.welcome h1 {
+  font-size: 34px;
+}
+.welcome .panel > p {
+  margin: 8px 0 30px;
+  color: var(--gray);
+  font-size: 15px;
+}
+.welcome form {
+  text-align: left;
+  gap: 19px;
+}
+.welcome .pw {
+  position: relative;
+}
+.pw button {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+}
+.pw input {
+  padding-right: 44px;
+}
+.welcome small {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 24px;
+}
+.welcome [role="alert"] {
+  color: #a63617;
+}
