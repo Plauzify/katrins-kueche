@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs>
+<radialGradient id="rbowl" cx="35%" cy="20%" r="85%"><stop offset="0" stop-color="#ffbc87"/><stop offset="0.3333333333333333" stop-color="#ff7359"/><stop offset="0.6666666666666666" stop-color="#e63640"/><stop offset="1" stop-color="#a42145"/></radialGradient>
+<radialGradient id="rim" cx="35%" cy="20%" r="85%"><stop offset="0" stop-color="#ffe2ae"/><stop offset="0.5" stop-color="#ff996e"/><stop offset="1" stop-color="#ff6547"/></radialGradient>
+<linearGradient id="inside" x1="0" x2="0.22" y2="1"><stop offset="0" stop-color="#9c2637"/><stop offset="1" stop-color="#f25431"/></linearGradient>
+<radialGradient id="rsoup" cx="35%" cy="20%" r="85%"><stop offset="0" stop-color="#ffc951"/><stop offset="0.5" stop-color="#ff8729"/><stop offset="1" stop-color="#d94211"/></radialGradient>
+<linearGradient id="potato" x1="0" x2="0.22" y2="1"><stop offset="0" stop-color="#fff4a8"/><stop offset="1" stop-color="#fbb230"/></linearGradient>
+<linearGradient id="wurst" x1="0" x2="0.22" y2="1"><stop offset="0" stop-color="#ffbd8b"/><stop offset="1" stop-color="#fe6551"/></linearGradient>
+</defs>
+<g fill="none" stroke="#cbc4b7" stroke-width="4" stroke-linecap="round" opacity=".8"><path d="M35 21q-5-4 0-10M50 17q-5-4 0-11M65 21q5-4 0-10"/></g>
+<rect x="29" y="78" rx="10" width="42" height="14" fill="url(#rim)"/>
+<path d="M3 42C3 105 97 105 97 42Z" fill="url(#rbowl)"/>
+<ellipse cx="50" cy="42" rx="47" ry="23" fill="url(#rim)"/>
+<ellipse cx="50" cy="42" rx="42" ry="19" fill="url(#inside)"/>
+<ellipse cx="50" cy="45" rx="41" ry="16.5" fill="url(#rsoup)"/>
+<path d="M14 64Q20 75 28 76" stroke="white" opacity=".33" stroke-width="4" stroke-linecap="round" fill="none"/><g fill="url(#potato)"><rect x="16" y="42" rx="3" width="13" height="11"/><rect x="41" y="28" rx="3" width="15" height="10"/><rect x="56" y="47" rx="3" width="12" height="11"/></g>
+<g transform="translate(32 36) rotate(-16)"><ellipse cy="3" rx="12" ry="8" fill="#982d18"/><ellipse rx="12" ry="8" fill="url(#wurst)" stroke="#b53a1a" stroke-width="2"/><path d="M-6-2h1M3 2h2M4-3h1" stroke="#ffdda5" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(43 51) rotate(10)"><ellipse cy="3" rx="12" ry="8" fill="#982d18"/><ellipse rx="12" ry="8" fill="url(#wurst)" stroke="#b53a1a" stroke-width="2"/><path d="M-6-2h1M3 2h2M4-3h1" stroke="#ffdda5" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(69 38) rotate(20)"><ellipse cy="3" rx="12" ry="8" fill="#982d18"/><ellipse rx="12" ry="8" fill="url(#wurst)" stroke="#b53a1a" stroke-width="2"/><path d="M-6-2h1M3 2h2M4-3h1" stroke="#ffdda5" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(54 45) scale(.65)"><path d="M0 0Q-16 0-13-10Q-3-12 0 0" fill="#59aa29"/><path d="M0 0Q-4-16 5-15Q13-11 0 0" fill="#83d736"/><path d="M0 0Q9-11 15-4Q12 4 0 0" fill="#33953b"/></g><path stroke="#68b132" stroke-width="4" d="M23 46l5 2M72 53l7-5M36 29l4-2"/>
+</svg>

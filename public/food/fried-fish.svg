@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs>
+<linearGradient id="edge" x1="0" x2="0.22" y2="1"><stop offset="0" stop-color="#d9ddfa"/><stop offset="0.5" stop-color="#9a9dc9"/><stop offset="1" stop-color="#7774a1"/></linearGradient>
+<linearGradient id="dish" x1="0" x2="0.22" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f2f4ff"/><stop offset="1" stop-color="#cdd2ed"/></linearGradient>
+<linearGradient id="well" x1="0" x2="0.22" y2="1"><stop offset="0" stop-color="#b7b9d5"/><stop offset="0.5" stop-color="#fffbfa"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="fillet" x1="0" x2="0.22" y2="1"><stop offset="0" stop-color="#ffed81"/><stop offset="0.3333333333333333" stop-color="#ffbc2b"/><stop offset="0.6666666666666666" stop-color="#e8770c"/><stop offset="1" stop-color="#b64e15"/></linearGradient>
+<linearGradient id="lemon" x1="0" x2="0.22" y2="1"><stop offset="0" stop-color="#fff777"/><stop offset="1" stop-color="#fdb918"/></linearGradient>
+</defs>
+<ellipse cx="50" cy="58" rx="47" ry="31" fill="url(#edge)"/>
+<ellipse cx="50" cy="54" rx="47" ry="30" fill="url(#dish)"/>
+<ellipse cx="50" cy="55" rx="40" ry="23" fill="url(#well)"/>
+<g transform="rotate(-21 50 50)">
+<path d="M9 49Q7 39 21 38Q33 28 45 32Q53 25 64 30Q87 26 91 45Q96 63 76 66L56 65Q48 69 36 62L16 58Q9 57 9 49" fill="url(#fillet)"/>
+<path d="M15 46Q27 36 40 37M50 35Q63 30 74 34" stroke="#fff3a1" stroke-linecap="round" stroke-width="4" fill="none"/>
+<path d="M23 51h4m6-8 3 2m4 8h4m4-11h4m8 10 4 1m6-12 5 2m3 12 3-2" stroke="#db6607" stroke-width="4" stroke-linecap="round"/>
+<path d="M31 55h3m9-14h2m10 17h3m2-18h4m6 11h3m5-13h2" stroke="#ffec70" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(66 58) rotate(-17)"><path d="M-19 0a19 19 0 0 0 38 0Z" fill="url(#lemon)" stroke="#f8a70b" stroke-width="2"/><path d="M-15 2a15 14 0 0 0 30 0ZM0 2v14M0 2l11 9M0 2l-11 9" stroke="#fffaca" stroke-width="2" fill="none"/></g>
+<g transform="translate(35 39) rotate(-16)"><path d="M0 0Q-16 0-13-10Q-3-12 0 0" fill="#59aa29"/><path d="M0 0Q-4-16 5-15Q13-11 0 0" fill="#83d736"/><path d="M0 0Q9-11 15-4Q12 4 0 0" fill="#33953b"/></g>
+</svg>

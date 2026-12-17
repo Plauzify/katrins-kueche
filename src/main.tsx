@@ -86,6 +86,22 @@ const units = [
   "TL",
   "Fl.",
 ];
+const dishIcons: Record<string, string> = {
+  "pot-of-food": "Eintopf",
+  spaghetti: "Spaghetti",
+  pizza: "Pizza",
+  "green-salad": "Salat",
+  "curry-rice": "Curry mit Reis",
+  pancakes: "Pfannkuchen",
+  "steaming-bowl": "Nudelsuppe",
+  fish: "Fisch",
+  "cabanossi-soup": "Cabanossi-Wurst-Suppe",
+  "gyros-soup": "Gyrossuppe",
+  carbonara: "Spaghetti Carbonara",
+  currywurst: "Currywurst",
+  "fried-fish": "Backfisch",
+  "french-fries": "Pommes",
+};
 const blank = (): Item => ({ name: "", n: 1, u: "Stk." });
 function Art({ pic }: { pic: string }) {
   return <img alt="" src={import.meta.env.BASE_URL + "food/" + pic + ".svg"} />;
@@ -566,21 +582,14 @@ function App({ s }: { s: ReturnType<typeof useKitchen> }) {
                   onChange={(e) => setR({ ...r, name: e.target.value })}
                 />
               </label>
-              <div className="choices">
-                {[
-                  "pot-of-food",
-                  "spaghetti",
-                  "pizza",
-                  "green-salad",
-                  "curry-rice",
-                  "pancakes",
-                  "steaming-bowl",
-                  "fish",
-                ].map((pic) => (
+              <div className="choices" role="group" aria-label="Gerichtssymbol">
+                {Object.entries(dishIcons).map(([pic, label]) => (
                   <button
                     key={pic}
                     type="button"
-                    aria-label={pic}
+                    aria-label={label}
+                    title={label}
+                    aria-pressed={r.icon === pic}
                     className={r.icon === pic ? "active" : ""}
                     onClick={() => setR({ ...r, icon: pic })}
                   >
@@ -588,6 +597,7 @@ function App({ s }: { s: ReturnType<typeof useKitchen> }) {
                   </button>
                 ))}
               </div>
+              <small aria-live="polite">Symbol · {dishIcons[r.icon]}</small>
               <label>
                 Portionen
                 <input
